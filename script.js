@@ -1,3 +1,5 @@
+alert("Ariana Creative Tech JavaScript is connected!");
+console.log("JavaScript is working!");
 document.addEventListener("DOMContentLoaded", function () {
 
   const navigationButtons = document.querySelectorAll(".nav-button");
